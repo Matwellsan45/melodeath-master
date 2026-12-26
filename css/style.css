@@ -35,6 +35,7 @@ body {
   transition: 0.3s;
 }
 
+
 /* line 16, ../../Arafath/CL/Cl November/221. Music/HTML/scss/theme-default.scss */
 a,
 .button {
@@ -1444,8 +1445,8 @@ label {
 /* line 40, ../../Arafath/CL/Cl November/221. Music/HTML/scss/_about.scss */
 .contact_rsvp {
   padding: 184px 0;
-  background-image: url("../img/video/107762_0_meta_ver159275961.jpg");
-  background-repeat: no-repeat;
+  background-image: url("../img/video/107762_0_meta_ver1592757961.jpg");
+  /*  background-repeat: no-repeat; */
   background-size: cover;
   position: relative;
   z-index: 2;

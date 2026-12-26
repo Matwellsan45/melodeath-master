@@ -3,7 +3,7 @@
 
   async function initAuth() {
     try {
-      if (!window.createAuth0Client) {
+      if (!window.auth0?.createAuth0Client) {
         console.warn("Auth0 SPA SDK não carregado");
         showLoggedOutUI(true);
         return;
@@ -15,7 +15,7 @@
         return;
       }
 
-      auth0Client = await createAuth0Client({
+      auth0Client = await window.auth0.createAuth0Client({
         domain: cfg.domain,
         clientId: cfg.clientId,
         authorizationParams: Object.assign(
